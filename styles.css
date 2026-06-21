@@ -114,39 +114,6 @@ summary:focus-visible {
   gap: 6px;
 }
 
-.language-switch {
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-  padding: 3px;
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  background: rgba(255, 249, 237, 0.8);
-}
-
-.language-switch button {
-  min-height: 30px;
-  padding: 0 9px;
-  border: 0;
-  border-radius: 6px;
-  background: transparent;
-  color: var(--muted);
-  cursor: pointer;
-  font: inherit;
-  font-size: 12px;
-  font-weight: 800;
-}
-
-.language-switch button:hover {
-  color: var(--felt);
-}
-
-.language-switch button[aria-pressed="true"] {
-  background: var(--felt);
-  color: var(--white);
-  box-shadow: 0 4px 10px rgba(13, 61, 49, 0.16);
-}
-
 .nav-links a {
   padding: 8px 11px;
   border-radius: 7px;
@@ -222,14 +189,6 @@ h3 {
 
 .zh {
   color: var(--muted);
-}
-
-html[lang="zh-Hans"] body {
-  font-family: "PingFang SC", "Hiragino Sans GB", -apple-system, BlinkMacSystemFont, sans-serif;
-}
-
-html[lang="ja"] body {
-  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
 .hero-actions {
@@ -684,10 +643,6 @@ details[open] summary::after {
     width: 100%;
     overflow-x: auto;
     padding-bottom: 2px;
-  }
-
-  .language-switch {
-    align-self: flex-start;
   }
 
   .nav-links a {
